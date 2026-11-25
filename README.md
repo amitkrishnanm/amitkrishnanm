@@ -1,7 +1,7 @@
 <h1 align="center">AK</h1>
 <h3 align="center">Amit Krishnan M</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kl09joker&label=Profile%20views&color=0e75b6&style=flat" alt="AK" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=amitkrishnanm&label=Profile%20views&color=0e75b6&style=flat" alt="AK" /> </p>
 
 # Languages:
 
@@ -16,8 +16,8 @@
 ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=kl09joker&show_icons=true&hide=&count_private=true&layout=compact&theme=react&hide_border=true&show_icons=true" alt="kl09joker" /></p>
-<p> <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=kl09joker&show_icons=true&hide=&count_private=true&layout=compact&theme=react&hide_border=true&show_icons=true" alt="kl09joker" /></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kl09joker&show_icons=true&hide=&count_private=true&layout=compact&theme=react&hide_border=true&show_icons=true" alt="kl09joker" /></p>
+<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=amitkrishnanm&show_icons=true&hide=&count_private=true&layout=compact&theme=react&hide_border=true&show_icons=true" alt="kl09joker" /></p>
+<p> <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=amitkrishnanm&show_icons=true&hide=&count_private=true&layout=compact&theme=react&hide_border=true&show_icons=true" alt="kl09joker" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amitkrishnanm&show_icons=true&hide=&count_private=true&layout=compact&theme=react&hide_border=true&show_icons=true" alt="kl09joker" /></p>
 
 ---
