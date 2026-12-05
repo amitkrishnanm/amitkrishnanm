@@ -21,13 +21,13 @@
 
 **Languages**
 <br/>
-![C#](https://img.shields.io/badge/C%23-111111?style=for-the-badge&logo=csharp&logoColor=EF4444)
+![C#](https://img.shields.io/badge/C%23-111111?style=for-the-badge&logo=dotnet&logoColor=EF4444)
 ![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=EF4444)
 ![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=EF4444)
 ![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=EF4444)
 ![Lua](https://img.shields.io/badge/Lua-111111?style=for-the-badge&logo=lua&logoColor=EF4444)
 ![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=EF4444)
-![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=EF4444)
+![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css&logoColor=EF4444)
 
 **Frameworks & Tech**
 <br/>
