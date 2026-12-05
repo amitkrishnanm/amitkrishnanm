@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00d4ff&height=180&section=header&text=AK%20%E2%80%A2%20Amit%20Krishnan%20M&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Security%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Game%20Systems%20Modding&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00d4ff&height=180&section=header&text=AK%20%E2%80%A2%20Amit%20Krishnan%20M&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Code%20%E2%80%A2%20Systems%20%E2%80%A2%20Automation&descAlignY=60&descSize=16" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Cybersecurity+%26+Explainable+AI+Enthusiast;C%23+%2F+Unity+ECS+Modder+for+Cities%3A+Skylines+II;Full-Stack+Web+%26+Python+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Building+web+apps%2C+security+tools+%26+game+mods;C%23+%2F+Unity+ECS+%E2%80%A2+Python+%E2%80%A2+TypeScript+%E2%80%A2+React;Always+experimenting%2C+tinkering+%26+shipping+clean+code" alt="Typing SVG" />
 </a>
 
 <p>
@@ -29,7 +29,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Frameworks, ML & Game Tech**
+**Frameworks & Tech**
 <br/>
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
