@@ -15,6 +15,14 @@
 
 </div>
 
+```bash
+ak@github:~$ whoami
+> Amit Krishnan M  //  Kerala, India
+> Focus   : Security · Game Systems · Automation
+> Stack   : C# (Unity ECS) · Python · TypeScript · React
+> Status  : Building, tinkering & shipping code
+```
+
 ---
 
 ### Tech Stack
@@ -71,6 +79,10 @@
       </td>
     </tr>
   </table>
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/amitkrishnanm/amitkrishnanm/output/github-snake-red.svg" alt="Contribution Snake" width="100%" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ef4444,50:7f1d1d,100:09090b&height=90&section=footer" width="100%" />
