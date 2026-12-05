@@ -15,14 +15,6 @@
 
 </div>
 
-```bash
-ak@github:~$ whoami
-> Amit Krishnan M  //  Kerala, India
-> Focus   : Security · Game Systems · Automation
-> Stack   : C# (Unity ECS) · Python · TypeScript · React
-> Status  : Building, tinkering & shipping code
-```
-
 ---
 
 ### Tech Stack
