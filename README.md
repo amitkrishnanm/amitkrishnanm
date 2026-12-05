@@ -13,6 +13,10 @@
   <img src="https://img.shields.io/badge/kl09joker-111111?style=for-the-badge&logo=discord&logoColor=EF4444" alt="Discord" />
 </p>
 
+<br/>
+
+<img src="./assets/bio-terminal.svg" alt="ak@github terminal bio" width="680" />
+
 </div>
 
 ---
