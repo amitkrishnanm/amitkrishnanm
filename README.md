@@ -15,7 +15,7 @@
 
 <br/>
 
-<img src="./assets/bio-terminal.svg" alt="ak@github terminal bio" width="680" />
+<img src="./assets/terminal.svg" alt="ak@github terminal" width="680" />
 
 </div>
 
