@@ -7,8 +7,8 @@
 </a>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=amitkrishnanm&label=Profile%20Views&color=dc2626&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Palakkad-Kerala%2C%20India-991b1b?style=for-the-badge&logo=googlemaps&logoColor=ffffff" alt="Location" />
+  <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Famitkrishnanm&label=PROFILE%20VIEWS&labelColor=%23111111&countColor=%23dc2626&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Palakkad%2C%20Kerala%2C%20India-111111?style=for-the-badge&logo=googlemaps&logoColor=EF4444" alt="Location" />
 </p>
 
 </div>
