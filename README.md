@@ -31,13 +31,13 @@
 
 **Frameworks & Tech**
 <br/>
-![React](https://img.shields.io/badge/React-7F1D1D?style=for-the-badge&logo=react&logoColor=FFFFFF)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-7F1D1D?style=for-the-badge&logo=tailwind-css&logoColor=FFFFFF)
-![Vite](https://img.shields.io/badge/Vite-7F1D1D?style=for-the-badge&logo=vite&logoColor=FFFFFF)
-![NodeJS](https://img.shields.io/badge/Node.js-7F1D1D?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF)
-![Streamlit](https://img.shields.io/badge/Streamlit-7F1D1D?style=for-the-badge&logo=streamlit&logoColor=FFFFFF)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-7F1D1D?style=for-the-badge&logo=scikitlearn&logoColor=FFFFFF)
-![Unity](https://img.shields.io/badge/Unity_ECS-7F1D1D?style=for-the-badge&logo=unity&logoColor=FFFFFF)
+![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=EF4444)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwind-css&logoColor=EF4444)
+![Vite](https://img.shields.io/badge/Vite-111111?style=for-the-badge&logo=vite&logoColor=EF4444)
+![NodeJS](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=EF4444)
+![Streamlit](https://img.shields.io/badge/Streamlit-111111?style=for-the-badge&logo=streamlit&logoColor=EF4444)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-111111?style=for-the-badge&logo=scikitlearn&logoColor=EF4444)
+![Unity](https://img.shields.io/badge/Unity_ECS-111111?style=for-the-badge&logo=unity&logoColor=EF4444)
 
 **Databases & Infra**
 <br/>
