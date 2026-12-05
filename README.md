@@ -8,7 +8,7 @@
 
 <p>
   <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Famitkrishnanm&label=PROFILE%20VIEWS&labelColor=%23111111&countColor=%23dc2626&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Palakkad%2C%20Kerala%2C%20India-111111?style=for-the-badge&logo=googlemaps&logoColor=EF4444" alt="Location" />
+  <img src="https://img.shields.io/badge/Kerala-111111?style=for-the-badge&logo=googlemaps&logoColor=EF4444" alt="Location" />
   <a href="https://www.instagram.com/akxz.7"><img src="https://img.shields.io/badge/%40akxz.7-111111?style=for-the-badge&logo=instagram&logoColor=EF4444" alt="Instagram" /></a>
   <a href="https://www.youtube.com/KL09JOKER"><img src="https://img.shields.io/badge/KL09JOKER-111111?style=for-the-badge&logo=youtube&logoColor=EF4444" alt="YouTube" /></a>
   <img src="https://img.shields.io/badge/kl09joker-111111?style=for-the-badge&logo=discord&logoColor=EF4444" alt="Discord" />
